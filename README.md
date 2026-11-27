@@ -2,7 +2,7 @@
 
 Halaman utama akun GitHub ini. Isinya:
 
-- `index.html` — mengarahkan ke aplikasi [Ruang Latihan](https://russel6-dev.github.io/ruang-latihan/)
-- `.well-known/assetlinks.json` — verifikasi Digital Asset Links untuk aplikasi Android Ruang Latihan
+- `index.html` — mengarahkan ke aplikasi [Latihan Band](https://russel6-dev.github.io/ruang-latihan/)
+- `.well-known/assetlinks.json` — verifikasi Digital Asset Links untuk aplikasi Android Latihan Band
   (supaya aplikasi tampil penuh tanpa baris alamat)
 - `.nojekyll` — supaya folder `.well-known` ikut disajikan GitHub Pages
