@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.russel6dev.latihanband",
+      "sha256_cert_fingerprints": [
+        "32:EC:3E:F9:80:CC:21:28:0A:66:B2:FC:C5:8E:A2:A0:2F:15:F0:FA:F8:AB:3E:C9:86:36:4F:3C:61:43:1C:08"
+      ]
+    }
+  }
+]
